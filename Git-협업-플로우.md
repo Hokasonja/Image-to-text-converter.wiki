@@ -2,9 +2,8 @@
 <br>
 
 #### 제안
-
-### flow
 ---
+### flow
 1. develop branch를 기본 branch로 설정
 2. 각자 로컬에서 brach 따서 (feature 별) 작업 후 remote/branch 로 push
 3. remote/branch -> remote/develop 머지 pr
@@ -12,13 +11,11 @@
 5. develop merge
 6. develop -> main merge
 
-
-### message convention
 ---
+### message convention
 feat/#issueNum - title
 
 content
 
-
-### pr convention
 ---
+### pr convention
