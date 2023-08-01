@@ -1,9 +1,14 @@
-Go version?
+#### Go version
 
-규빈: 1.20 으로 시작 (맞출 의향 있음)
+규빈: 1.20
+
 신필: ?
 
+---
+#### 패키지 의존성 관리
 
 Go module 사용
 
-path 사용 x
+gopath 사용 x
+
+---
