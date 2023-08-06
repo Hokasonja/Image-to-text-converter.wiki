@@ -20,3 +20,4 @@ content
 
 ---
 ### pr convention
+기본적으로 브랜치명, 단어는 완전한 단어로
