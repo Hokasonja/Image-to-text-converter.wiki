@@ -4,7 +4,7 @@
 #### 제안
 ---
 ### flow
-1. main branch를 기본 branch로 설정
+1. develop branch를 기본 branch로 설정
 2. 각자 로컬에서 brach 따서 (feature 별) 작업 후 remote/branch 로 push
 3. remote/branch -> remote/develop 머지 pr
 4. pr 리뷰 및 aprove
@@ -14,7 +14,7 @@
 
 ---
 ### message convention
-feat/#issueNum - title
+feat - title
 
 content
 
